@@ -66,7 +66,7 @@
 
   <p>
     <a href="https://github.com/thahaniazmi">
-      <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=thahaniazmi&bg_color=0D1117&color=C8A9DF&line=7F4CA5&point=F472B6&area=true&area_color=4B1C71&hide_border=true" alt="Contribution Activity Graph" />
+      <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=thahaniazmi&bg_color=0D1117&color=C8A9DF&line=7F4CA5&point=F472B6&area=true&area_color=4B1C71&hide_border=true&border_color=0D1117" alt="Contribution Activity Graph" />
     </a>
   </p>
 

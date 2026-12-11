@@ -201,8 +201,8 @@ function renderSvg(stats) {
     </style>
   </defs>
 
-  <!-- Card Background & Border -->
-  <rect x="0.5" y="0.5" width="839" height="174" rx="4.5" fill="#0D1117" stroke="#4B1C71" stroke-width="1" />
+  <!-- Card Background -->
+  <rect x="0.5" y="0.5" width="839" height="174" rx="4.5" fill="#0D1117" />
 
   <!-- Column Dividers -->
   <line x1="168" y1="28" x2="168" y2="147" stroke="#4B1C71" stroke-width="1" />

@@ -178,13 +178,13 @@ function renderSvg(stats) {
     const w = idx === stats.languages.length - 1
       ? Math.max(0, barX + barWidth - cursorX)
       : Math.round((parseFloat(lang.pct) / 100) * barWidth * 10) / 10;
-    const rect = `<rect x="${cursorX}" y="58" width="${w}" height="6" fill="${escapeXml(lang.color)}" />`;
+    const rect = `<rect x="${cursorX}" y="69" width="${w}" height="6" fill="${escapeXml(lang.color)}" />`;
     cursorX += w;
     return rect;
   }).join('\n    ');
 
   const langRows = stats.languages.map((lang, idx) => {
-    const y = 86 + idx * 22;
+    const y = 97 + idx * 22;
     return `
     <circle cx="700" cy="${y - 4}" r="4" fill="${escapeXml(lang.color)}" />
     <text x="710" y="${y}" fill="#E5E7EB" font-size="12" font-weight="500">${escapeXml(lang.name)}</text>
@@ -194,7 +194,7 @@ function renderSvg(stats) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="840" height="175" viewBox="0 0 840 175" role="img" aria-label="GitHub Stats">
   <defs>
     <clipPath id="lang-bar-clip">
-      <rect x="${barX}" y="58" width="${barWidth}" height="6" rx="3" />
+      <rect x="${barX}" y="69" width="${barWidth}" height="6" rx="3" />
     </clipPath>
     <style>
       text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif; }
@@ -202,7 +202,7 @@ function renderSvg(stats) {
   </defs>
 
   <!-- Card Background -->
-  <rect x="0.5" y="0.5" width="839" height="174" rx="4.5" fill="#0D1117" />
+  <rect x="0.5" y="0.5" width="839" height="174" rx="4.5" fill="transparent" />
 
   <!-- Column Dividers -->
   <line x1="168" y1="28" x2="168" y2="147" stroke="#4B1C71" stroke-width="1" />
@@ -212,37 +212,37 @@ function renderSvg(stats) {
 
   <!-- Column 1: Total Stars -->
   <g text-anchor="middle">
-    <text x="84" y="72" fill="#C8A9DF" font-size="28" font-weight="700">${escapeXml(stats.totalStars)}</text>
-    <text x="84" y="102" fill="#9B64C4" font-size="14" font-weight="500">Total Stars</text>
-    <text x="84" y="127" fill="#9CA3AF" font-size="12">Earned</text>
+    <text x="84" y="83" fill="#C8A9DF" font-size="28" font-weight="700">${escapeXml(stats.totalStars)}</text>
+    <text x="84" y="113" fill="#9B64C4" font-size="14" font-weight="500">Total Stars</text>
+    <text x="84" y="138" fill="#9CA3AF" font-size="12">Earned</text>
   </g>
 
   <!-- Column 2: Total Contributions -->
   <g text-anchor="middle">
-    <text x="252" y="72" fill="#C8A9DF" font-size="28" font-weight="700">${escapeXml(stats.totalContributions)}</text>
-    <text x="252" y="102" fill="#9B64C4" font-size="14" font-weight="500">Total Contributions</text>
-    <text x="252" y="127" fill="#9CA3AF" font-size="12">${escapeXml(stats.contribRange)}</text>
+    <text x="252" y="83" fill="#C8A9DF" font-size="28" font-weight="700">${escapeXml(stats.totalContributions)}</text>
+    <text x="252" y="113" fill="#9B64C4" font-size="14" font-weight="500">Total Contributions</text>
+    <text x="252" y="138" fill="#9CA3AF" font-size="12">${escapeXml(stats.contribRange)}</text>
   </g>
 
   <!-- Column 3: Current Streak -->
   <g>
-    <circle cx="420" cy="59" r="28" fill="none" stroke="#F472B6" stroke-width="3.5" stroke-dasharray="158 18" stroke-dashoffset="-79" stroke-linecap="round" />
-    <path d="M420 20c-1.8 2.8-5 5.4-5 9.2 0 2.8 2.2 5 5 5s5-2.2 5-5c0-1.6-.7-3.1-1.6-4.3-.3 1.4-1.3 2.3-2.3 2.3 1.1-2.1.6-4.8-1.1-7.2z" fill="#F472B6" />
-    <text x="420" y="67" fill="#C8A9DF" font-size="24" font-weight="700" text-anchor="middle">${escapeXml(stats.currentStreak)}</text>
-    <text x="420" y="108" fill="#F472B6" font-size="14" font-weight="700" text-anchor="middle">Current Streak</text>
-    <text x="420" y="129" fill="#9CA3AF" font-size="12" text-anchor="middle">${escapeXml(stats.currRange)}</text>
+    <circle cx="420" cy="70" r="28" fill="none" stroke="#F472B6" stroke-width="3.5" stroke-dasharray="158 18" stroke-dashoffset="-79" stroke-linecap="round" />
+    <path d="M420 31c-1.8 2.8-5 5.4-5 9.2 0 2.8 2.2 5 5 5s5-2.2 5-5c0-1.6-.7-3.1-1.6-4.3-.3 1.4-1.3 2.3-2.3 2.3 1.1-2.1.6-4.8-1.1-7.2z" fill="#F472B6" />
+    <text x="420" y="78" fill="#C8A9DF" font-size="24" font-weight="700" text-anchor="middle">${escapeXml(stats.currentStreak)}</text>
+    <text x="420" y="119" fill="#F472B6" font-size="14" font-weight="700" text-anchor="middle">Current Streak</text>
+    <text x="420" y="140" fill="#9CA3AF" font-size="12" text-anchor="middle">${escapeXml(stats.currRange)}</text>
   </g>
 
   <!-- Column 4: Longest Streak -->
   <g text-anchor="middle">
-    <text x="588" y="72" fill="#C8A9DF" font-size="28" font-weight="700">${escapeXml(stats.longestStreak)}</text>
-    <text x="588" y="102" fill="#9B64C4" font-size="14" font-weight="500">Longest Streak</text>
-    <text x="588" y="127" fill="#9CA3AF" font-size="12">${escapeXml(stats.longestRange)}</text>
+    <text x="588" y="83" fill="#C8A9DF" font-size="28" font-weight="700">${escapeXml(stats.longestStreak)}</text>
+    <text x="588" y="113" fill="#9B64C4" font-size="14" font-weight="500">Longest Streak</text>
+    <text x="588" y="138" fill="#9CA3AF" font-size="12">${escapeXml(stats.longestRange)}</text>
   </g>
 
   <!-- Column 5: Top 3 Languages -->
   <g>
-    <text x="756" y="42" fill="#9B64C4" font-size="14" font-weight="500" text-anchor="middle">Top Languages</text>
+    <text x="756" y="53" fill="#9B64C4" font-size="14" font-weight="500" text-anchor="middle">Top Languages</text>
     <g clip-path="url(#lang-bar-clip)">
       ${barSegments}
     </g>${langRows}

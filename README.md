@@ -24,7 +24,6 @@
 </p>
 
 <div align="center">
-  <br />
 
   <p><b>Languages &amp; Frontend</b></p>
   <p>
@@ -47,7 +46,6 @@
     </a>
   </p>
 
-  <br />
 </div>
 
 <p align="center">

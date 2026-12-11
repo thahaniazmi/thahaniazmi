@@ -19,6 +19,9 @@
 
 </div>
 
+<p align="center">
+  <img src="./assets/divider.svg" width="95%" alt="" />
+</p>
 
 <div align="center">
   <br />
@@ -47,6 +50,9 @@
   <br />
 </div>
 
+<p align="center">
+  <img src="./assets/divider.svg" width="95%" alt="" />
+</p>
 
 <div align="center">
 
@@ -64,6 +70,9 @@
 
 </div>
 
+<p align="center">
+  <img src="./assets/divider.svg" width="95%" alt="" />
+</p>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B1C71,35:7F4CA5,70:F472B6,100:4B1C71&height=100&section=footer&v=13" width="100%" alt="Footer Banner" />

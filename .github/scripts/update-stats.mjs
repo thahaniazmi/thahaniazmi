@@ -83,7 +83,7 @@ async function fetchStats() {
             }
           }
         }
-        repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
+        repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
           nodes {
             stargazerCount
             languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {

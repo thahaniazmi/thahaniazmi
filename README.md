@@ -56,17 +56,15 @@
 
   <p>
     <a href="https://github.com/thahaniazmi">
-      <img height="170" src="https://github-stats-extended.vercel.app/api?username=thahaniazmi&show_icons=true&count_private=true&bg_color=0D1117&title_color=C8A9DF&icon_color=F472B6&text_color=E5E7EB&border_color=4B1C71" alt="Thahani Azmi's GitHub Stats" />
+      <img width="180" src="https://github-stats-extended.vercel.app/api?username=thahaniazmi&show_icons=true&count_private=true&hide=commits,prs,issues,contribs&hide_rank=true&hide_title=true&card_width=180&bg_color=0D1117&title_color=C8A9DF&icon_color=F472B6&text_color=E5E7EB&border_color=4B1C71" alt="Total Stars" />
     </a>
     &nbsp;
     <a href="https://github.com/thahaniazmi">
-      <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=thahaniazmi&layout=compact&langs_count=8&bg_color=0D1117&title_color=C8A9DF&text_color=E5E7EB&border_color=4B1C71" alt="Top Languages" />
+      <img height="135" src="https://streak-stats.demolab.com?user=thahaniazmi&background=0D1117&border=4B1C71&stroke=4B1C71&ring=F472B6&fire=F472B6&currStreakNum=C8A9DF&sideNums=C8A9DF&currStreakLabel=F472B6&sideLabels=9B64C4&dates=9CA3AF" alt="GitHub Streak" />
     </a>
-  </p>
-
-  <p>
+    &nbsp;
     <a href="https://github.com/thahaniazmi">
-      <img src="https://streak-stats.demolab.com?user=thahaniazmi&background=0D1117&border=4B1C71&stroke=4B1C71&ring=F472B6&fire=F472B6&currStreakNum=C8A9DF&sideNums=C8A9DF&currStreakLabel=F472B6&sideLabels=9B64C4&dates=9CA3AF" alt="GitHub Streak" />
+      <img width="230" src="https://github-stats-extended.vercel.app/api/top-langs/?username=thahaniazmi&layout=compact&langs_count=3&hide_title=true&bg_color=0D1117&title_color=C8A9DF&text_color=E5E7EB&border_color=4B1C71" alt="Top 3 Languages" />
     </a>
   </p>
 

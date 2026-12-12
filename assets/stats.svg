@@ -9,7 +9,7 @@
   </defs>
 
   <!-- Card Background -->
-  <rect x="0.5" y="0.5" width="839" height="174" rx="4.5" fill="#0D1117" />
+  <rect x="0.5" y="0.5" width="839" height="174" rx="4.5" fill="transparent" />
 
   <!-- Column Dividers -->
   <line x1="168" y1="28" x2="168" y2="147" stroke="#4B1C71" stroke-width="1" />
@@ -26,7 +26,7 @@
 
   <!-- Column 2: Total Contributions -->
   <g text-anchor="middle">
-    <text x="252" y="83" fill="#C8A9DF" font-size="28" font-weight="700">987</text>
+    <text x="252" y="83" fill="#C8A9DF" font-size="28" font-weight="700">1002</text>
     <text x="252" y="113" fill="#9B64C4" font-size="14" font-weight="500">Total Contributions</text>
     <text x="252" y="138" fill="#9CA3AF" font-size="12">Sep 15, 2023 - Present</text>
   </g>
@@ -42,27 +42,27 @@
 
   <!-- Column 4: Longest Streak -->
   <g text-anchor="middle">
-    <text x="588" y="83" fill="#C8A9DF" font-size="28" font-weight="700">30</text>
+    <text x="588" y="83" fill="#C8A9DF" font-size="28" font-weight="700">21</text>
     <text x="588" y="113" fill="#9B64C4" font-size="14" font-weight="500">Longest Streak</text>
-    <text x="588" y="138" fill="#9CA3AF" font-size="12">Oct 25 - Nov 23</text>
+    <text x="588" y="138" fill="#9CA3AF" font-size="12">Sep 6 - Sep 26</text>
   </g>
 
   <!-- Column 5: Top 3 Languages -->
   <g>
     <text x="756" y="53" fill="#9B64C4" font-size="14" font-weight="500" text-anchor="middle">Top Languages</text>
     <g clip-path="url(#lang-bar-clip)">
-      <rect x="694" y="69" width="59.1" height="6" fill="#f1e05a" />
-    <rect x="753.1" y="69" width="51.3" height="6" fill="#3178c6" />
-    <rect x="804.4" y="69" width="13.600000000000023" height="6" fill="#c6538c" />
+      <rect x="694" y="69" width="63.7" height="6" fill="#f1e05a" />
+    <rect x="757.7" y="69" width="47.7" height="6" fill="#3178c6" />
+    <rect x="805.4000000000001" y="69" width="12.599999999999909" height="6" fill="#c6538c" />
     </g>
     <circle cx="700" cy="93" r="4" fill="#f1e05a" />
     <text x="710" y="97" fill="#E5E7EB" font-size="12" font-weight="500">JavaScript</text>
-    <text x="818" y="97" fill="#9CA3AF" font-size="11.5" text-anchor="end">47.7%</text>
+    <text x="818" y="97" fill="#9CA3AF" font-size="11.5" text-anchor="end">51.4%</text>
     <circle cx="700" cy="115" r="4" fill="#3178c6" />
     <text x="710" y="119" fill="#E5E7EB" font-size="12" font-weight="500">TypeScript</text>
-    <text x="818" y="119" fill="#9CA3AF" font-size="11.5" text-anchor="end">41.4%</text>
+    <text x="818" y="119" fill="#9CA3AF" font-size="11.5" text-anchor="end">38.5%</text>
     <circle cx="700" cy="137" r="4" fill="#c6538c" />
     <text x="710" y="141" fill="#E5E7EB" font-size="12" font-weight="500">SCSS</text>
-    <text x="818" y="141" fill="#9CA3AF" font-size="11.5" text-anchor="end">10.9%</text>
+    <text x="818" y="141" fill="#9CA3AF" font-size="11.5" text-anchor="end">10.1%</text>
   </g>
 </svg>

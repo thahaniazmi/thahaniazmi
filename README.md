@@ -56,7 +56,7 @@
 
   <p>
     <a href="https://github.com/thahaniazmi">
-      <img width="95%" src="./assets/stats.svg?v=1797565305" alt="Thahani Azmi's GitHub Stats" />
+      <img width="95%" src="./assets/stats.svg?v=1797651432" alt="Thahani Azmi's GitHub Stats" />
     </a>
   </p>
 

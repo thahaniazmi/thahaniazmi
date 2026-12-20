@@ -26,7 +26,7 @@
 
   <!-- Column 2: Total Contributions -->
   <g text-anchor="middle">
-    <text x="252" y="83" fill="#C8A9DF" font-size="28" font-weight="700">1102</text>
+    <text x="252" y="83" fill="#C8A9DF" font-size="28" font-weight="700">1117</text>
     <text x="252" y="113" fill="#9B64C4" font-size="14" font-weight="500">Total Contributions</text>
     <text x="252" y="138" fill="#9CA3AF" font-size="12">Sep 15, 2023 - Present</text>
   </g>
@@ -35,9 +35,9 @@
   <g>
     <circle cx="420" cy="70" r="28" fill="none" stroke="#F472B6" stroke-width="3.5" stroke-dasharray="158 18" stroke-dashoffset="-79" stroke-linecap="round" />
     <path d="M420 31c-1.8 2.8-5 5.4-5 9.2 0 2.8 2.2 5 5 5s5-2.2 5-5c0-1.6-.7-3.1-1.6-4.3-.3 1.4-1.3 2.3-2.3 2.3 1.1-2.1.6-4.8-1.1-7.2z" fill="#F472B6" />
-    <text x="420" y="78" fill="#C8A9DF" font-size="24" font-weight="700" text-anchor="middle">7</text>
+    <text x="420" y="78" fill="#C8A9DF" font-size="24" font-weight="700" text-anchor="middle">8</text>
     <text x="420" y="119" fill="#F472B6" font-size="14" font-weight="700" text-anchor="middle">Current Streak</text>
-    <text x="420" y="140" fill="#9CA3AF" font-size="12" text-anchor="middle">Dec 13 - Dec 19</text>
+    <text x="420" y="140" fill="#9CA3AF" font-size="12" text-anchor="middle">Dec 13 - Dec 20</text>
   </g>
 
   <!-- Column 4: Longest Streak -->
@@ -51,18 +51,18 @@
   <g>
     <text x="756" y="53" fill="#9B64C4" font-size="14" font-weight="500" text-anchor="middle">Top Languages</text>
     <g clip-path="url(#lang-bar-clip)">
-      <rect x="694" y="69" width="73.4" height="6" fill="#f1e05a" />
-    <rect x="767.4" y="69" width="38.9" height="6" fill="#3178c6" />
-    <rect x="806.3" y="69" width="11.700000000000045" height="6" fill="#663399" />
+      <rect x="694" y="69" width="90.1" height="6" fill="#3178c6" />
+    <rect x="784.1" y="69" width="18.2" height="6" fill="#f1e05a" />
+    <rect x="802.3000000000001" y="69" width="15.699999999999932" height="6" fill="#c6538c" />
     </g>
-    <circle cx="700" cy="93" r="4" fill="#f1e05a" />
-    <text x="710" y="97" fill="#E5E7EB" font-size="12" font-weight="500">JavaScript</text>
-    <text x="818" y="97" fill="#9CA3AF" font-size="11.5" text-anchor="end">59.2%</text>
-    <circle cx="700" cy="115" r="4" fill="#3178c6" />
-    <text x="710" y="119" fill="#E5E7EB" font-size="12" font-weight="500">TypeScript</text>
-    <text x="818" y="119" fill="#9CA3AF" font-size="11.5" text-anchor="end">31.4%</text>
-    <circle cx="700" cy="137" r="4" fill="#663399" />
-    <text x="710" y="141" fill="#E5E7EB" font-size="12" font-weight="500">CSS</text>
-    <text x="818" y="141" fill="#9CA3AF" font-size="11.5" text-anchor="end">9.4%</text>
+    <circle cx="700" cy="93" r="4" fill="#3178c6" />
+    <text x="710" y="97" fill="#E5E7EB" font-size="12" font-weight="500">TypeScript</text>
+    <text x="818" y="97" fill="#9CA3AF" font-size="11.5" text-anchor="end">72.7%</text>
+    <circle cx="700" cy="115" r="4" fill="#f1e05a" />
+    <text x="710" y="119" fill="#E5E7EB" font-size="12" font-weight="500">JavaScript</text>
+    <text x="818" y="119" fill="#9CA3AF" font-size="11.5" text-anchor="end">14.7%</text>
+    <circle cx="700" cy="137" r="4" fill="#c6538c" />
+    <text x="710" y="141" fill="#E5E7EB" font-size="12" font-weight="500">SCSS</text>
+    <text x="818" y="141" fill="#9CA3AF" font-size="11.5" text-anchor="end">12.6%</text>
   </g>
 </svg>
